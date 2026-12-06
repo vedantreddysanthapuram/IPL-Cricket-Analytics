@@ -43,7 +43,7 @@ The main objective is to explore match results, compare team performance and und
 ## Dashboard
 **IPL Cricket Performance Dashboard**
 
-https://github.com/vedantreddysanthapuram/IPL-Cricket-Analytics
+ht[Open IPL Cricket Performance Dashboard](https://dbc-67ce651f-b616.cloud.databricks.com/sql/dashboardsv3/01f1f122bb1710f3a8df9bcd2ef129c9?o=7474658990879225)
 
 ## Project Files
 - IPL_Cricket_Analytics.ipynb – Jupyter Notebook
